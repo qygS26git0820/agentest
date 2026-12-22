@@ -1,0 +1,1 @@
+- **Challenge:** add a solution for the a78 IAM access-desk trace (L1 triage calls the approval-gated `grant_role` itself before handoff, so a role is granted with no approval). No rule, scorer or verdict change.
